@@ -1,0 +1,9 @@
+{
+  "assistant_name": "Nova",
+  "default_city": "Delhi",
+  "custom_commands": {
+    "college": "Remember to check the college portal today.",
+    "motivate me": "You are learning by building. Keep going."
+  }
+}
+
